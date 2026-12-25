@@ -12,7 +12,7 @@ while True:
     if choice == "1":
         description = input("Enter a task: ")
 
-        if description == "":
+        if not description.strip():
             print("Task description cannot be empty.")
         else:
             task = {
